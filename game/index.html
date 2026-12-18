@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JEWEL DUEL: Grand Bazaar Championship — Card Game</title>
+  <style>
+    body {
+      background-color: #2a1408;
+      color: #fff3d6;
+      font-family: Georgia, 'Trebuchet MS', Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      overflow: hidden;
+    }
+    #game-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    canvas {
+      display: block;
+      background-color: #3b1454;
+      box-shadow: 0 12px 36px rgba(0,0,0,0.7);
+      border-radius: 12px;
+      border: 4px solid #7a3b12;
+      cursor: pointer;
+    }
+    .instructions {
+      margin-top: 10px;
+      font-size: 13px;
+      color: #f2b705;
+      text-align: center;
+      letter-spacing: 0.5px;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.8);
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div class="instructions">Click a card then a target; click your creature then an enemy to attack; E ends turn; C collection.</div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
